@@ -8,6 +8,30 @@ Features:
 - Includes search functionality across title, category, and author name
 - Orders results by creation date (descending)
 - Returns essential startup information including author details
+
+```javascript
+export const STARTUPS_QUERY = defineQuery(`
+    *[_type == "startup" && defined(slug.current) && !defined($search) 
+    
+    || title match $search 
+    || category match $search 
+    || author-> name match $search] 
+    
+    | order(_createdAt desc) {
+        _id, 
+        title,
+        slug,
+        _createdAt,
+        views,
+        description,
+        category,
+        image,
+        author -> {
+            _id, name, image, bio
+        }
+}`);
+
+```
 ### STARTUP_BY_ID_QUERY
 Retrieves a single startup document by its ID.
 Returns:

@@ -39,6 +39,23 @@ Returns:
 - Author details
 - Startup pitch
 - View count
+```javascript
+export const STARTUP_BY_ID_QUERY = defineQuery(`
+    *[_type == "startup" && _id == $id][0] {
+        _id,
+        title,
+        slug,
+        _createdAt, 
+        author -> {
+            _id, name, username, image, bio
+        },
+        views,
+        description,
+        category,
+        image,
+        pitch
+}`);
+```
 ### STARTUP_VIEWS_QUERY
 A lightweight query that fetches only the ID and view count for a specific startup.
 ### AUTHOR_BY_GITHUB_ID_QUERY

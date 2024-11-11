@@ -33,4 +33,3 @@ This file is typically used in conjunction with form submissions for creating ne
 ## Security
 - Server-side execution ensures secure data handling
 - Authentication check prevents unauthorized access
-- Input sanitization through slugifyHere's a wiki-style article describing the `actions.ts` file:

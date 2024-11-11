@@ -7,11 +7,11 @@ The file begins with "use server" directive, indicating that all actions within 
 ### Main Function
 `createStartup`
 The primary function that handles the creation of new startup entries.
-Parameters:
-state: Any type (current state)
-form: FormData object containing startup details
-pitch: string representing the startup pitch
-Function Flow:
+#### Parameters:
+- state: Any type (current state)
+- form: FormData object containing startup details
+- pitch: string representing the startup pitch
+#### Function Flow:
 Authenticates the user session
 Extracts form data (title, description, category, link)
 Generates a URL-friendly slug from the title

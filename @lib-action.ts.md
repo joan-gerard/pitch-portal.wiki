@@ -12,16 +12,16 @@ The primary function that handles the creation of new startup entries.
 - form: FormData object containing startup details
 - pitch: string representing the startup pitch
 #### Function Flow:
-Authenticates the user session
-Extracts form data (title, description, category, link)
-Generates a URL-friendly slug from the title
-Creates a structured startup object
-Saves the startup to Sanity.io database
+1. Authenticates the user session
+2. Extracts form data (title, description, category, link)
+3. Generates a URL-friendly slug from the title
+4. Creates a structured startup object
+5. Saves the startup to Sanity.io database
 ### Dependencies
-@/auth: Authentication handling
-slugify: URL-friendly string generation
-@/sanity/lib/write-client: Sanity.io write client
-Custom utility: parseServerActionResponse
+- @/auth: Authentication handling
+- slugify: URL-friendly string generation
+- @/sanity/lib/write-client: Sanity.io write client
+- Custom utility: parseServerActionResponse
 Error Handling
 The function implements try-catch error handling and returns structured responses using parseServerActionResponse helper function.
 ## Response Format

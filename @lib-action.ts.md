@@ -1,4 +1,3 @@
-# Actions.ts
 ## Overview
 `actions.ts` is a server-side TypeScript file that contains server actions for handling startup-related operations in a web application. The file is located in the `lib` directory and integrates with Sanity.io as a content management system.
 ## Key Components

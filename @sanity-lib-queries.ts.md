@@ -58,12 +58,30 @@ export const STARTUP_BY_ID_QUERY = defineQuery(`
 ```
 ### STARTUP_VIEWS_QUERY
 A lightweight query that fetches only the ID and view count for a specific startup.
+```javascript
+export const STARTUP_VIEWS_QUERY = defineQuery(`
+    *[_type == "startup" && _id == $id][0] {
+        _id, views
+}`)
+```
 ### AUTHOR_BY_GITHUB_ID_QUERY
 Retrieves author information using their GitHub ID.
 Returns:
 - Author's basic information
 - Social details
 - Biography
+```javascript
+export const AUTHOR_BY_GITHUB_ID_QUERY = defineQuery(`
+    *[_type == "author" && id == $id][0] {
+        _id,
+        id,
+        name,
+        username,
+        email,
+        image,
+        bio
+}`)
+```
 ## Usage
 These queries are designed to be used with the next-sanity package, which provides type-safe query execution in Next.js applications. Each query is exported as a constant and can be imported where needed.
 ## Technical Details

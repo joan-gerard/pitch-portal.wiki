@@ -22,7 +22,7 @@ The primary function that handles the creation of new startup entries.
 - slugify: URL-friendly string generation
 - @/sanity/lib/write-client: Sanity.io write client
 - Custom utility: parseServerActionResponse
-Error Handling
+### Error Handling
 The function implements try-catch error handling and returns structured responses using parseServerActionResponse helper function.
 ## Response Format
 Returns a parsed server response object containing:

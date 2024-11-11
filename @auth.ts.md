@@ -4,7 +4,7 @@
 This file configures authentication for a Next.js application using NextAuth.js with GitHub as the authentication provider. It also integrates with Sanity.io for user data management.
 ## Key Components
 ### Type Declarations
-The file extends the default NextAuth session type to include a custom id field:
+The file extends the default NextAuth `Session` type to include a custom `id` field:
 
 ```javascript
 declare module "next-auth" {
@@ -22,23 +22,23 @@ declare module "next-auth" {
 ### Authentication Configuration
 The main configuration exports four essential functions: handlers, signIn, signOut, and auth, configured with the following callbacks:
 1. SignIn Callback
-Triggers when a user signs in
-Checks if the user exists in Sanity using their GitHub ID
-Creates a new author record in Sanity if the user doesn't exist
-Fields stored:
-Author type
-GitHub ID
-Name
-Username
-Email
-Profile image
-Bio
+- Triggers when a user signs in
+- Checks if the user exists in Sanity using their GitHub ID
+- Creates a new author record in Sanity if the user doesn't exist
+- Fields stored:
+  - Author type
+  - GitHub ID
+  - Name
+  - Username
+  - Email
+  - Profile image
+  - Bio
 2. JWT Callback
-Manages the JSON Web Token
-Fetches the user's Sanity document ID
-Adds the Sanity document ID to the token
+- Manages the JSON Web Token
+- Fetches the user's Sanity document ID
+- Adds the Sanity document ID to the token
 3. Session Callback
-Adds the Sanity document ID to the session object
+- Adds the Sanity document ID to the session object
 ## Dependencies
 - next-auth: Core authentication library
 - next-auth/providers/github: GitHub authentication provider

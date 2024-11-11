@@ -31,6 +31,6 @@ Error case: Error message with status "ERROR"
 ## Usage
 This file is typically used in conjunction with form submissions for creating new startup entries in the application's database.
 ## Security
-Server-side execution ensures secure data handling
-Authentication check prevents unauthorized access
-Input sanitization through slugifyHere's a wiki-style article describing the `actions.ts` file:
+- Server-side execution ensures secure data handling
+- Authentication check prevents unauthorized access
+- Input sanitization through slugifyHere's a wiki-style article describing the `actions.ts` file:

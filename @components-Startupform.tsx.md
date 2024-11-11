@@ -10,9 +10,9 @@ Located in `components/StartupForm.tsx`, this component provides a comprehensive
 - Toast Notifications: Displays success/error messages using a toast system
 ## Technical Details
 ### State Management
-Uses React's useState for local state management
-Implements useActionState for form submission handling
-Manages form errors through a dedicated errors state object
+- Uses React's useState for local state management
+- Implements useActionState for form submission handling
+- Manages form errors through a dedicated errors state object
 ### Key Components
 1. Input Fields:
 - Title

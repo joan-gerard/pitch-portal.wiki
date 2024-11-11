@@ -43,9 +43,9 @@ Adds the Sanity document ID to the session object
 - next-auth: Core authentication library
 - next-auth/providers/github: GitHub authentication provider
 - Sanity.io related imports:
- - client: Read-only Sanity client
- - writeClient: Write-enabled Sanity client
- - AUTHOR_BY_GITHUB_ID_QUERY: Query to fetch author by GitHub ID
+  - client: Read-only Sanity client
+  - writeClient: Write-enabled Sanity client
+  - AUTHOR_BY_GITHUB_ID_QUERY: Query to fetch author by GitHub ID
 ## Usage
 This configuration file enables:
 - GitHub-based authentication

@@ -56,6 +56,11 @@ export const STARTUP_BY_ID_QUERY = defineQuery(`
         pitch
 }`);
 ```
+### STARTUPS_BY_AUTHOR_QUERY
+Fetches all startups associated with a specific author.
+- Input Parameters: authorId
+- Returns: Array of startup objects by the specified author
+- Notable Features: Orders results by creation date (descending)
 ### STARTUP_VIEWS_QUERY
 A lightweight query that fetches only the ID and view count for a specific startup.
 ```javascript

@@ -61,6 +61,26 @@ Fetches all startups associated with a specific author.
 - Input Parameters: authorId
 - Returns: Array of startup objects by the specified author
 - Notable Features: Orders results by creation date (descending)
+```javascript
+export const STARTUPS_BY_AUTHOR_QUERY = defineQuery(`
+    *[_type == "startup" && author -> _id == $authorId]
+    
+    | order(_createdAt desc) {
+        _id,
+        title,
+        slug,
+        _createdAt, 
+        author -> {
+            _id, name, username, image, bio
+        },
+        views,
+        description,
+        category,
+        image,
+        pitch
+}`);
+
+```
 ### STARTUP_VIEWS_QUERY
 A lightweight query that fetches only the ID and view count for a specific startup.
 ```javascript
